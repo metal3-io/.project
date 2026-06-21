@@ -1,0 +1,79 @@
+# .project metadata for Metal3
+# Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
+
+# TODO: Add project website URL
+# TODO: Set slack_channels
+# TODO: Set identity_type under legal (has_dco, has_cla)
+# TODO: Add adopters list (ADOPTERS.md)
+# TODO: Add package_managers if distributed via registries
+
+schema_version: "1.0.0"
+slug: "metal3io"
+name: "Metal3"
+description: "Bare metal host provisioning for Kubernetes"
+type: "project"
+project_lead: "adilGhaffarDev" # TODO: AUTO-DETECTED — please verify
+# TODO: Set CNCF Slack channel(s)
+# slack_channels:
+#   - name: "#metal3io"
+#     primary: true
+
+maturity_log:
+  - phase: "incubating"
+    date: "2026-06-21T17:31:21Z"
+    issue: "https://github.com/cncf/sandbox/issues/272" # TODO: AUTO-DETECTED — please verify
+
+repositories:
+  - "https://github.com/metal3-io/cluster-api-provider-metal3"
+  - "https://github.com/metal3-io/ironic-standalone-operator"
+  - "https://github.com/metal3-io/ip-address-manager"
+  - "https://github.com/metal3-io/baremetal-operator"
+  - "https://github.com/metal3-io/metal3-docs"
+  - "https://github.com/metal3-io/utility-images"
+  - "https://github.com/metal3-io/community"
+  - "https://github.com/metal3-io/metal3-io.github.io"
+  - "https://github.com/metal3-io/ironic-image"
+
+# TODO: Add project website
+# website: "https://metal3io.io"
+
+artwork: "https://raw.githubusercontent.com/cncf/artwork/master/projects/metal3/icon/color/metal3-icon-color.svg"
+
+# TODO: Add ADOPTERS.md if your project tracks adopters
+# adopters:
+#   path: "https://github.com/metal3-io/baremetal-operator/blob/main/ADOPTERS.md"
+
+
+# TODO: Add package manager identifiers if your project is distributed via registries
+# package_managers:
+#   docker: "metal3-io/baremetal-operator"
+
+
+security:
+  policy:
+    path: "https://github.com/metal3-io/.github/blob/main/SECURITY.md"
+  contact:
+    advisory_url: "https://github.com/metal3-io/baremetal-operator/security/advisories/new"
+
+governance:
+  contributing:
+    path: "https://github.com/metal3-io/baremetal-operator/blob/main/CONTRIBUTING.md"
+  code_of_conduct:
+    path: "https://github.com/cncf/foundation/blob/main/code-of-conduct.md"
+
+legal:
+  license:
+    path: "https://github.com/metal3-io/baremetal-operator/blob/main/LICENSE"
+  identity_type:
+    has_dco: true
+    has_cla: false
+    dco_url:
+      path: "https://developercertificate.org/"
+
+documentation:
+  readme:
+    path: "https://github.com/metal3-io/baremetal-operator/blob/main/README.md"
+
+
+# CLOMonitor Score: 89/100
+# Documentation: 97 | License: 86 | Best Practices: 91 | Security: 78
