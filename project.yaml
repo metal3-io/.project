@@ -1,78 +1,140 @@
 # .project metadata for Metal3
 # Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
 
-# TODO: Add project website URL
-# TODO: Set slack_channels
-# TODO: Set identity_type under legal (has_dco, has_cla)
-# TODO: Add adopters list (ADOPTERS.md)
-# TODO: Add package_managers if distributed via registries
-
 schema_version: "1.0.0"
 slug: "metal3io"
-name: "Metal3"
+name: "metal3-io"
 description: "Bare metal host provisioning for Kubernetes"
 type: "project"
-project_lead: "adilGhaffarDev" # TODO: AUTO-DETECTED — please verify
-# TODO: Set CNCF Slack channel(s)
-# slack_channels:
-#   - name: "#metal3io"
-#     primary: true
+project_lead: "metal3-io/metal3_maintainers"
+slack_channels:
+  - name: "#cluster-api-baremetal"
+    workspace: "kubernetes"
+    link: "https://kubernetes.slack.com/messages/CHD49TLE7"
+    primary: true
 
 maturity_log:
+  - phase: "sandbox"
+    date: "2020-09-08T00:00:00Z"
+    issue: "https://github.com/cncf/toc/pull/408"
   - phase: "incubating"
-    date: "2026-06-21T17:31:21Z"
-    issue: "https://github.com/cncf/sandbox/issues/272" # TODO: AUTO-DETECTED — please verify
+    date: "2025-08-14T00:00:00Z"
+    issue: "https://github.com/cncf/toc/issues/1365"
 
 repositories:
-  - "https://github.com/metal3-io/cluster-api-provider-metal3"
-  - "https://github.com/metal3-io/ironic-standalone-operator"
-  - "https://github.com/metal3-io/ip-address-manager"
-  - "https://github.com/metal3-io/baremetal-operator"
-  - "https://github.com/metal3-io/metal3-docs"
-  - "https://github.com/metal3-io/utility-images"
-  - "https://github.com/metal3-io/community"
-  - "https://github.com/metal3-io/metal3-io.github.io"
-  - "https://github.com/metal3-io/ironic-image"
+  - url: "https://github.com/metal3-io/baremetal-operator"
+    primary: true
+    tags: [core]
+  - url: "https://github.com/metal3-io/cluster-api-provider-metal3"
+    tags: [core]
+  - url: "https://github.com/metal3-io/ip-address-manager"
+    tags: [core]
+  - url: "https://github.com/metal3-io/ironic-standalone-operator"
+    tags: [core]
+  - url: "https://github.com/metal3-io/ironic-image"
+    tags: [core]
+  - url: "https://github.com/metal3-io/ironic-ipa-downloader"
+    tags: [core]
+  - url: "https://github.com/metal3-io/utility-images"
+    tags: [core, tooling]
+  - url: "https://github.com/metal3-io/metal3-dev-env"
+    tags: [tooling]
+  - url: "https://github.com/metal3-io/project-infra"
+    tags: [infra]
+  - url: "https://github.com/metal3-io/metal3-docs"
+    tags: [docs]
+  - url: "https://github.com/metal3-io/metal3-io.github.io"
+    tags: [docs]
+  - url: "https://github.com/metal3-io/community"
+    tags: [community]
+  - url: "https://github.com/metal3-io/.github"
+    tags: [community]
 
-# TODO: Add project website
-# website: "https://metal3io.io"
+website: "https://metal3.io/"
 
-artwork: "https://raw.githubusercontent.com/cncf/artwork/master/projects/metal3/icon/color/metal3-icon-color.svg"
+artwork: "https://raw.githubusercontent.com/cncf/artwork/main/projects/metal3-io/icon/color/metal3-icon-color.svg"
 
-# TODO: Add ADOPTERS.md if your project tracks adopters
-# adopters:
-#   path: "https://github.com/metal3-io/baremetal-operator/blob/main/ADOPTERS.md"
+adopters:
+  path: "https://github.com/metal3-io/community/blob/main/ADOPTERS.md"
+
+social:
+  youtube: "https://www.youtube.com/channel/UC_xneeYbo-Dl4g-U78xW15g/videos"
+
+mailing_lists:
+  - "metal3-dev@googlegroups.com"
+  - "metal3-security@googlegroups.com"
+  - "metal3-ci@googlegroups.com"
+  - "metal3-release@googlegroups.com"
+  - "cncf-metal3-io-maintainers@lists.cncf.io"
 
 
-# TODO: Add package manager identifiers if your project is distributed via registries
-# package_managers:
-#   docker: "metal3-io/baremetal-operator"
+package_managers:
+  docker:
+    - "quay.io/metal3-io/baremetal-operator"
+    - "quay.io/metal3-io/cluster-api-provider-metal3"
+    - "quay.io/metal3-io/ip-address-manager"
+    - "quay.io/metal3-io/ironic-standalone-operator"
+    - "quay.io/metal3-io/ironic"
+    - "quay.io/metal3-io/ironic_cs10"
+    - "quay.io/metal3-io/ironic-client"
+    - "quay.io/metal3-io/ironic-ipa-downloader"
+    - "quay.io/metal3-io/keepalived"
+    - "quay.io/metal3-io/ipxe-builder"
+    - "quay.io/metal3-io/ipxe-binaries"
+  go:
+    - "github.com/metal3-io/baremetal-operator/apis"
+    - "github.com/metal3-io/baremetal-operator/pkg/hardwareutils"
+    - "github.com/metal3-io/cluster-api-provider-metal3/api"
+    - "github.com/metal3-io/ip-address-manager/api"
+    - "github.com/metal3-io/ironic-standalone-operator/api"
 
 
 security:
   policy:
     path: "https://github.com/metal3-io/.github/blob/main/SECURITY.md"
   contact:
+    email: "metal3-security@googlegroups.com"
     advisory_url: "https://github.com/metal3-io/baremetal-operator/security/advisories/new"
 
 governance:
   contributing:
-    path: "https://github.com/metal3-io/baremetal-operator/blob/main/CONTRIBUTING.md"
+    path: "https://github.com/metal3-io/community/blob/main/CONTRIBUTING.md"
   code_of_conduct:
-    path: "https://github.com/cncf/foundation/blob/main/code-of-conduct.md"
+    path: "https://github.com/metal3-io/community/blob/main/CODE_OF_CONDUCT.md"
+  governance_doc:
+    path: "https://github.com/metal3-io/community/blob/main/GOVERNANCE.md"
+  vendor_neutrality_statement:
+    path: "https://github.com/metal3-io/community/blob/main/VENDOR_NEUTRALITY.md"
+  decision_making_process:
+    path: "https://github.com/metal3-io/community/blob/main/maintainers/README.md"
+  roles_and_teams:
+    path: "https://github.com/metal3-io/community/blob/main/CONTRIBUTOR-ROLE.md"
+  contributor_ladder:
+    path: "https://github.com/metal3-io/community/blob/main/CONTRIBUTOR-LADDER.md"
+  comms_channels:
+    path: "https://github.com/metal3-io/community#socializing"
+  maintainer_lifecycle:
+    onboarding_doc:
+      path: "https://github.com/metal3-io/community/blob/main/maintainers/README.md#granting-approval-access"
+    offboarding_policy:
+      path: "https://github.com/metal3-io/community/blob/main/maintainers/README.md#revoking-approval-access"
 
 legal:
   license:
-    path: "https://github.com/metal3-io/baremetal-operator/blob/main/LICENSE"
+    path: "https://github.com/metal3-io/community/blob/main/LICENSE"
   identity_type:
     has_dco: true
     has_cla: false
     dco_url:
-      path: "https://developercertificate.org/"
+      path: "https://github.com/metal3-io/community/blob/main/DCO"
 
 documentation:
   readme:
-    path: "https://github.com/metal3-io/baremetal-operator/blob/main/README.md"
+    path: "https://github.com/metal3-io/community/blob/main/README.md"
+
+landscape:
+  category: "Provisioning"
+  subcategory: "Automation & Configuration"
 
 
 # CLOMonitor Score: 89/100
